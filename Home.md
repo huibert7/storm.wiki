@@ -31,7 +31,7 @@ You could create user-defined variables and assign default values to them by set
 
 This simple page would be translated by the Web Datablade to:
 
-´´´
+```
 <html>
 <head>
    <title>Simple Demo</title>
@@ -40,7 +40,7 @@ This simple page would be translated by the Web Datablade to:
    My first computer was an: Apple II
 </body>
 </html>
-´´´
+```
 
 The nice thing about the Web datable is that it would automatically parse the header and create variables for all GET and POST parameters, including multipart/form-data used to handle file uploads. Uploaded files would be stored in a temp directory and erased automatically after the page was executed. In this case, the variable would contain the path to the uploaded file. This allowed files to be easily upload to the database in smart blob fields.
 
