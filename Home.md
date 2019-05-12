@@ -12,7 +12,7 @@ The web datablade was a web development environment that allowed to easily creat
 ## Programming with the Informix Web Datablade
 Although the web datable offered some advanced functions, most developers only used a limited number of custom tags in their web applications.
 
-The original documentation for the Informix Web Datablade can be found here.
+The original developer documentation for the Informix Web Datablade can be found here.
 
 ### Using variables in web pages
 You could create user-defined variables and assign default values to them by setting them using the NAME attribute of the MIVAR tag within an AppPage. The MIVAR tag was also used to display the value of a variable.
