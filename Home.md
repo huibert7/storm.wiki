@@ -7,4 +7,6 @@ Illustra was a commercialized version of the Postgres object-relational database
 
 When IDS 9.2 was released, Informix launched several datablades to demonstrate the potential of the new technology. Some of the most successful extensions available at launch were the web, excalibur text search and time series datablades.
 
-The web datablade was a web development environment that allowed to easily create database powered web sites.
+The web datablade was a web development environment that allowed to easily create database powered web sites. Like many other contemporary solutions the dynamic HTML pages contained custom tags that allowed developers to easily display data stored in the IDS database. Unlike other web development platforms, though, web pages were stored and resolved inside the database, which simplified version control and application backup.
+
+## Programming with the Informix Web Datablade
