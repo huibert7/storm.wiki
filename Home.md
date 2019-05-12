@@ -25,8 +25,9 @@ You could create user-defined variables and assign default values to them by set
 <body>`
    <?MIVAR>$(SETVAR,$computer,Apple II)<?/MIVAR>`
    <?MIVAR>My first computer was an: $computer<?/MIVAR>`
-</body>`
-</html>```
+</body>
+</html>
+```
 
 This simple page would be translated by the Web Datablade to:
 
