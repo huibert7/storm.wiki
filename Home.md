@@ -10,3 +10,11 @@ When IDS 9.2 was released, Informix launched several datablades to demonstrate t
 The web datablade was a web development environment that allowed to easily create database powered web sites. Like many other contemporary solutions the dynamic HTML pages contained custom tags that allowed developers to easily display data stored in the IDS database. Unlike other web development platforms, though, web pages were stored and resolved inside the database, which simplified version control and application backup.
 
 ## Programming with the Informix Web Datablade
+Although the web datable offered some advanced functions, most developers only used a limited number of custom tags in their web applications.
+
+The original documentation for the Informix Web Datablade can be found here.
+
+### Using variables in web pages
+
+### Using Web Datablade Tags in web pages
+
