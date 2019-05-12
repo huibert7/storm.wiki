@@ -15,6 +15,29 @@ Although the web datable offered some advanced functions, most developers only u
 The original documentation for the Informix Web Datablade can be found here.
 
 ### Using variables in web pages
+You could create user-defined variables and assign default values to them by setting them using the NAME attribute of the MIVAR tag within an AppPage. The MIVAR tag was also used to display the value of a variable.
+
+**Example**
+<html>
+<head>
+   <title>Simple Demo</title>
+</head>
+<body>
+   <?MIVAR>$(SETVAR,$computer,Apple II)<?/MIVAR>
+   <?MIVAR>My first computer was an: $computer<?/MIVAR>
+</body>
+</html>
+
+This simple page would be translated by the Web Datablade to:
+
+<html>
+<head>
+   <title>Simple Demo</title>
+</head>
+<body>
+   My first computer was an: Apple II
+</body>
+</html>
+
 
 ### Using Web Datablade Tags in web pages
-
