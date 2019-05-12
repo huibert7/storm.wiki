@@ -3,3 +3,8 @@
 I started working on project Storm in 2001. IBM had just acquired Informix Software and we needed a solution to migrate existing Informix Web Datablade customers to J2EE (preferably to IBM WebSphere).
 
 ## About the Informix Web Datablade
+Illustra was a commercialized version of the Postgres object-relational database management system (DBMS) sold by Illustra Information Technologies, a company formed by Michael Stonebraker and Gary Morgenthaler. The technology's extensibility model centered on DataBlade modules that defined types and associated index methods, operators, and functions for purposes and data domains that included Web publishing, search and manipulation of text, and management of geospatial information. The company was sold to Informix in 1997. The technology was folded into the Informix 7 OnLine product line, leading eventually to the creation of the unified Informix Universal Server (IDS 9.2) product line. The entire Informix product line was sold to IBM in 2001.
+
+When IDS 9.2 was released, Informix launched several datablades to demonstrate the potential of the new technology. Some of the most successful extensions available at launch were the web, excalibur text search and time series datablades.
+
+The web datablade was a web development environment that allowed to easily create database powered web sites.
