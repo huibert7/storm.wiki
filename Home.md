@@ -16,6 +16,11 @@ Most developers will probably want to jump directly to the last section
 
 Project Storm was developed after IBM acquired the database assets of Informix Software as a tool to help customers migrate their applications built with proprietary technologies to standard J2EE application servers such as IBM's WebSphere. In that process I developed a framework that enabled programmers with little or no J2EE experience to develop complex J2EE web applications.
 
+Project Storm was burned from the experience my team and I built from writing web applications in the late nineties and early 2000's with the following tools:
+
+* The Informix Web Datablade
+* The Dynamo Application Server from Art and Technology Group (ATG)
+
 ## About the Informix Web Datablade
 Illustra was a commercialized version of the Postgres object-relational database management system (DBMS) sold by Illustra Information Technologies, a company formed by Michael Stonebraker and Gary Morgenthaler. The technology's extensibility model centered on DataBlade modules that defined types and associated index methods, operators, and functions for purposes and data domains that included Web publishing, search and manipulation of text, and management of geospatial information. The company was sold to Informix in 1997. The technology was folded into the Informix 7 OnLine product line, leading eventually to the creation of the unified Informix Universal Server (IDS 9.2) product line. The entire Informix product line was sold to IBM in 2001.
 
