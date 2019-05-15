@@ -232,7 +232,7 @@ Please feel free to change the path of the directory where the uploaded files wi
 
 The file taglib.tld contains the definition of each one of the standard project storm tags and must be placed in the WEB-INF directory of your java web app on your application server (I usually work with WebSphere Liberty Profile).
 
-** Start developing **
+**Start developing**
 
 This is all the code that you need to add at the beginning of your JSP page in order to use the project storm tags:
 
