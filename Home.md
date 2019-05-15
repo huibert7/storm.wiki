@@ -200,6 +200,16 @@ Project Storm was built on the following principles
 ## Dynamic web application development doesn't have to be hard
 Not all applications are alike. Some are very simple and will be used only by hundreds or thousands of users. In many cases they replace client/server applications that became obsolete. These applications often need to be built by in-house developers with little to no budget and do not have scalability levels that require using extremely complex technologies. Project Storm is great for this kind of projects and scales extremely well.
 
+This is all the code that you need to add at the beginning of your JSP page in order to use the project storm tags:
+
+```
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
+<%@ taglib prefix="st" uri="WEB-INF/taglib.tld"%>
+<%@ taglib prefix="mt" uri="WEB-INF/mytaglib.tld"%>
+```
+
+In general it is recommended that you use two separate taglibs. The first one is project storm's. The second one will contain the tags you create by subclassing 
+
 ## JSP pages should contain as little Java code as possible to improve readability
 UX developers should be able to build their web pages armed only with a good knowledge of HTML, CSS and JavaScript. By providing them with custom tags that are very similar to standard HTML, they do not need to learn any Java.
 
