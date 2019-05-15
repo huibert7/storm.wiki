@@ -139,11 +139,39 @@ Simple tools may not produce cutting edge applications but allow for high produc
 
 Around 1999, Informix licensed the Dynamo Application Server from ATG to offer Informix customers e-commerce solutions. At the time, this application server was quite revolutionary because it allowed to generate dynamic web pages (.jhtml pages) when work on the JSP standard was still ongoing. In addition, .jhtml pages could use reusable custom tags written in Java called droplets. Droplets offered advanced functionality that is still not available in J2EE custom tags today, and did so at least two years before Sun introduced support for custom tags in J2EE 1.3.
 
+Eventually ATG discovered that they had lost the application server battle and that they couldn't compete with BEA's WebLogic or IBM's WebSphere application servers. They migrated their e-commerce and personalization platform to J2EE (by using custom tags, although the droplet name remains) and were acquired by Oracle in late 2010.
+
+As of today, Oracle still uses droplets in their ATG Web Commerce platform which is used by major retailers around the world.
+
+The following code snippet (extracted from the Oracle ATG documentation site) shows how a droplet is used to implement a switch tag, which is the functional equivalent to the <?MIBLOCK> tag used by the Web Datablade.
+
+```
+<dsp:importbean bean="/atg/dynamo/droplet/Switch"/>
+
+<tr>
+  <td valign=top><dsp:valueof param="person.name"/></td>
+  <td valign=top><dsp:valueof param="person.skillLevel"/></td>
+  <td valign=top>
+    <dsp:droplet name="Switch">
+      <dsp:param name="value" param="person.hasCar"/>
+      <dsp:oparam name="false">
+        none
+      </dsp:oparam>
+      <dsp:oparam name="true">
+        can carry <dsp:valueof param="person.carCapacity"/>
+        <dsp:droplet name="Switch">
+          <dsp:param name="value" param="carCapacity"/>
+          <dsp:oparam name="1"> person</dsp:oparam>
+          <dsp:oparam name="default"> people</dsp:oparam>
+        </dsp:droplet>
+      </dsp:oparam>
+    </dsp:droplet>
+  </td>
+</tr>
+```
+
 ### Lessons learned from using ATG droplets
 There are big benefits to be obtained from standard reusable web components. Development can be clearly divided between UX developers who focus on the presentation and back-end developers who deliver the reusable components.
-
-### What happened to .jhtml pages and droplets
-Eventually ATG discovered that they had lost the application server battle and that they couldn't compete with BEA's WebLogic or IBM's WebSphere application servers. They migrated their e-commerce and personalization platform to J2EE (by using custom tags, although the droplet name remains) and were acquired by Oracle in 2011.
 
 # Using project Storm to migrate legacy Informix Web Datable and i.Sell web apps to J2EE
 
