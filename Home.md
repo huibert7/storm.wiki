@@ -134,3 +134,8 @@ Like any web development tool, the Informix Web Datablade made it easy to genera
 
 ### Lessons learned from the success of the Informix Web Datablade
 Simple tools may not produce cutting edge applications but allow for high productivity. At a time where many simple enterprise applications had to be quickly rewritten for the web, a simple tool that quickly enabled unexperienced developers to deliver results was exactly what the market required. Even today, the enduring success of scripting languages such as Ruby, Perl or PHP demonstrate that there is a need for simple tools. That said, ideally those simple tools should not sacrifice code readability or reusability on the altar of simplicity.
+
+## About the Dynamo Application Server from Art and Technology Group (ATG)
+
+Around 1999, Informix licensed the Dynamo Application Server from ATG to offer Informix customers e-commerce solutions. At the time, this application server was quite revolutionary because it allowed to generate dynamic web pages (.jhtml pages) when work on the JSP standard was still ongoing. In addition, .jhtml pages could use reusable custom tags written in Java called droplets. Droplets offered advanced functionality that is still not available in J2EE custom tags today, and did so at least two years before Sun introduced support for custom tags in J2EE 1.3.
+
