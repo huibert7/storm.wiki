@@ -200,6 +200,36 @@ Project Storm was built on the following principles
 ## Dynamic web application development doesn't have to be hard
 Not all applications are alike. Some are very simple and will be used only by hundreds or thousands of users. In many cases they replace client/server applications that became obsolete. These applications often need to be built by in-house developers with little to no budget and do not have scalability levels that require using extremely complex technologies. Project Storm is great for this kind of projects and scales extremely well.
 
+**Configuration**
+You first need to update your web.xml file
+
+Add the following xml lines to your <web-app> to register the storm tag library:
+
+```
+<taglib>
+   <taglib-uri>stormtags</taglib-uri>
+   <taglib-location>/WEB-INF/taglib.tld</taglib-location>
+</taglib>
+ ```
+
+Also add the following lines to register the FileUploadFilter that will handle file uploads automatically
+
+```
+<filter>
+   <filter-name>FileUploadFilter</filter-name>
+   <display-name>FileUploadFilter</display-name>
+   <filter-class>com.ibm.instantportal.tags.general.utilities.filter.FileUploadFilter</filter-class>
+   <init-param>
+      <param-name>tempDirectory</param-name>
+      <param-value>C:\IBM\ws\workspace3\InstantPortalWeb\WebContent\temp\</param-value>
+   </init-param>
+</filter>
+<filter-mapping>
+   <filter-name>FileUploadFilter</filter-name>
+   <url-pattern>/*</url-pattern>
+</filter-mapping>
+```
+
 This is all the code that you need to add at the beginning of your JSP page in order to use the project storm tags:
 
 ```
