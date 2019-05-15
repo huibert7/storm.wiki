@@ -32,9 +32,9 @@ The main advantage of the web datable was that it made it very easy to develop d
 **Example**
 ```<html>
 <head>
-   <title>Simple SQL query Demo</title>`
-</head>`
-<body>`
+   <title>Simple SQL query Demo</title>
+</head>
+<body>
    <?MISQL SQL="select first_name, last_name, title from staff;">
       <b>$1 $2</b>, $3<br>
    <?/MISQL>
@@ -44,9 +44,9 @@ The main advantage of the web datable was that it made it very easy to develop d
 This simple example produces the following HTML page:
 ```<html>
 <head>
-   <title>Simple SQL query Demo</title>`
-</head>`
-<body>`
+   <title>Simple SQL query Demo</title>
+</head>
+<body>
    <b>John Somebody</B>, Senior Consultant<br>
    <b>Joe Average</B>, Consultant<br>
    <b>Mark Markup</B>, Software Development Engineer<br>
@@ -60,11 +60,11 @@ You could create user-defined variables and assign default values to them by set
 **Example**
 ```<html>
 <head>
-   <title>Simple Demo</title>`
-</head>`
-<body>`
-   <?MIVAR>$(SETVAR,$computer,Apple II)<?/MIVAR>`
-   <?MIVAR>My first computer was an: $computer<?/MIVAR>`
+   <title>Simple Demo</title>
+</head>
+<body>
+   <?MIVAR>$(SETVAR,$computer,Apple II)<?/MIVAR>
+   <?MIVAR>My first computer was an: $computer<?/MIVAR>
 </body>
 </html>
 ```
