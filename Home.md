@@ -201,9 +201,8 @@ Project Storm was built on the following principles
 Not all applications are alike. Some are very simple and will be used only by hundreds or thousands of users. In many cases they replace client/server applications that became obsolete. These applications often need to be built by in-house developers with little to no budget and do not have scalability levels that require using extremely complex technologies. Project Storm is great for this kind of projects and scales extremely well.
 
 **Configuration**
-You first need to update your web.xml file
 
-Add the following xml lines to your <web-app> to register the storm tag library:
+You first need to update your web.xml file. Add the following xml lines to your <web-app> to register the storm tag library:
 
 ```
 <taglib>
