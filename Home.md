@@ -239,16 +239,22 @@ This is all the code that you need to add at the beginning of your JSP page in o
 ```
 <%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
 <%@ taglib prefix="st" uri="WEB-INF/taglib.tld"%>
-<%@ taglib prefix="mt" uri="WEB-INF/mytaglib.tld"%>
 ```
-
-In general it is recommended that you use two separate taglibs. The first one is project storm's (that is why its prefix is "st"). The second one will contain the tags you create by subclassing either the StormSuccessTag or StormLoopTag classes. Advanced users may also want to subclass StormTag, although this shouldn't be necessary in most cases. More on this later.
 
 ## JSP pages should contain as little Java code as possible to improve readability
 UX developers should be able to build their web pages armed only with a good knowledge of HTML, CSS and JavaScript. By providing them with custom tags that are very similar to standard HTML, they do not need to learn any Java.
 
 ## Business logic should be contained in reusable components
-This was the idea behind EJBs. However, EJBs failed because they were too complex. On the other hand, custom tags can be developed by Java programmers who only require basic Java and SQL proficiency. They just need to subclass one the basic tags and they are ready to go. Is it better if the custom tag developer is a Java expert? Yes it is, but it is not required. Java beginners can start writing custom tags in a couple of hours. 
+This was the idea behind EJBs. However, EJBs failed because they were too complex. On the other hand, custom tags can be developed by Java programmers who only require basic Java and SQL proficiency. They just need to subclass one the basic tags and they are ready to go. Is it better if the custom tag developer is a Java expert? Yes it is, but it is not required. Java beginners can start writing custom tags in a couple of hours.
+
+In general it is recommended that you use two separate taglibs. The first one is project storm's (with the prefix  "st"). The second one will contain the tags you create by subclassing either the StormSuccessTag or StormLoopTag classes. Advanced users may also want to subclass StormTag, although this shouldn't be necessary in most cases. More on this later.
+
+```
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
+<%@ taglib prefix="st" uri="WEB-INF/taglib.tld"%>
+<%@ taglib prefix="mt" uri="WEB-INF/mytaglib.tld"%>
+```
+
 
 ## Business objects should be standardized
 JSP tags should return standardized business objects as POJOs (Plain Old Java Beans). That means that (when possible) when a tag either receives or returns a business object such as Customer, Account or Product, it needs to have a clearly defined structure. Therefore, a developer using the FindCustomer, UpdateCustomer or InsertCustomer know exactly what parameter type needs to be supplied. It will always be a Customer java bean.
