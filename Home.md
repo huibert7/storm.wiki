@@ -112,6 +112,8 @@ The second page uploads the file to the database.
    <title>Simple Upload Demo (Page 2)</title>
 </head>
 <body>
+   <?MISQL SQL="insert into files values (0,filetoblob('$file','client','uploads','object'));">
+   <?/MISQL>
 </body>
 </html>
 ```
@@ -121,8 +123,8 @@ Like any web development tool, the Informix Web Datablade made it easy to genera
 
 ```
 <?MIBLOCK COND="$(XST,$computer)">
-      <?MIVAR>My first computer was an: $computer<?/MIVAR>
-   <?/MIBLOCK>
+   <?MIVAR>My first computer was an: $computer<?/MIVAR>
+<?/MIBLOCK>
 ```
 
 ### Lessons learned from the success of the Informix Web Datablade
