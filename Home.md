@@ -184,6 +184,26 @@ At the time I had already decided that encapsulating SQL queries in custom tags 
 * Automatically handle incoming uploaded files
 * A framework that allows Java developers to easily create new custom tags that can be easily documented and used
 
+During the years 2001-2005, Project storm was heavily used to migrate web applications of different levels of complexity, demonstrating that it is a mature and solid tool for J2EE development.
+
 # Using project Storm to quickly build J2EE web applications
 
+## Guiding principles
+
+Project Storm was built on the following principles
+* Dynamic web application development doesn't have to be hard
+* JSP pages should contain as little Java code as possible to improve readability
+* Business logic should be contained in reusable components
+* Business objects should be standardized
+
+# Dynamic web application development doesn't have to be hard
+Not all applications are alike. Some are very simple and will be used only by hundreds or thousands of users. In many cases they replace client/server applications that became obsolete. These applications often need to be built by in-house developers with little to no budget and do not have scalability levels that require using extremely complex technologies. Project Storm is great for this kind of projects and scales extremely well.
+
+# JSP pages should contain as little Java code as possible to improve readability
+UX developers should be able to build their web pages armed only with a good knowledge of HTML, CSS and JavaScript. By providing them with custom tags that are very similar to standard HTML, they do not need to learn any Java.
+
+# Business logic should be contained in reusable components
+This was the idea behind EJBs. However, EJBs failed because they were too complex. On the other hand, custom tags can be developed by Java programmers who only require basic Java and SQL proficiency. They just need to subclass one the basic tags and they are ready to go. Is it better if the custom tag developer is a Java expert? Yes it is, but it is not required. Java beginners can start writing custom tags in a couple of hours. 
+
+# Business objects should be standardized
 JSP tags should return standardized business objects as POJOs (Plain Old Java Beans). That means that (when possible) when a tag either receives or returns a business object such as Customer, Account or Product, it needs to have a clearly defined structure. Therefore, a developer using the FindCustomer, UpdateCustomer or InsertCustomer know exactly what parameter type needs to be supplied. It will always be a Customer java bean.
