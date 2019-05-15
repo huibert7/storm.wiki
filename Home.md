@@ -117,9 +117,9 @@ The second page uploads the file to the database.
 
 Like any web development tool, the Informix Web Datablade made it easy to generate conditional web blocks, based on an expression value. For example, the following HTML block would be generated if the $computer variable was defined:
 
-```<?MIBLOCK COND="$(XST,$computer">
+```<?MIBLOCK COND="$(XST,$computer)">
       <?MIVAR>My first computer was an: $computer<?/MIVAR>
-   <?/MISQL>
+   <?/MIBLOCK>
 ```
 
 ### Lessons learned from the success of the Informix Web Datablade
