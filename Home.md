@@ -14,6 +14,32 @@ Although the web datable offered some advanced functions, most developers only u
 
 The original developer documentation for the Informix Web Datablade can be found here.
 
+### Executing SQL queries in web pages
+The main advantage of the web datable was that it made it very easy to develop database driven web applications.
+
+**Example**
+```<html>
+<head>
+   <title>Simple SQL query Demo</title>`
+</head>`
+<body>`
+   <?MISQL SQL="select first_name, last_name, title from staff;"><b>$1 $2</b>, $3<br><?/MISQL>
+</body>
+</html>
+```
+This simple example produces the following HTML page:
+```<html>
+<head>
+   <title>Simple SQL query Demo</title>`
+</head>`
+<body>`
+   <b>John Somebody</B>, Senior Consultant<br>
+   <b>Joe Average</B>, Consultant<br>
+   <b>Mark Markup</B>, Software Development Engineer<br>
+</body>
+</html>
+```
+
 ### Using variables in web pages
 You could create user-defined variables and assign default values to them by setting them using the NAME attribute of the MIVAR tag within an AppPage. The MIVAR tag was also used to display the value of a variable.
 
