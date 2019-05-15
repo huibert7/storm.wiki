@@ -208,7 +208,9 @@ This is all the code that you need to add at the beginning of your JSP page in o
 <%@ taglib prefix="mt" uri="WEB-INF/mytaglib.tld"%>
 ```
 
-In general it is recommended that you use two separate taglibs. The first one is project storm's. The second one will contain the tags you create by subclassing 
+In general it is recommended that you use two separate taglibs. The first one is project storm's (that is why its prefix is "st"). The second one will contain the tags you create by subclassing either the StormSuccessTag or StormLoopTag classes. Advanced users may also want to subclass StormTag, although this shouldn't be necessary in most cases. More on this later.
+
+The file taglib.tld contains the definition of each one of the standard project storm tags and must be paced in the WEB-INF directory of your java web app on your application server (I usually work with WebSphere Liberty Profile).
 
 ## JSP pages should contain as little Java code as possible to improve readability
 UX developers should be able to build their web pages armed only with a good knowledge of HTML, CSS and JavaScript. By providing them with custom tags that are very similar to standard HTML, they do not need to learn any Java.
