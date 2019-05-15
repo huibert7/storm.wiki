@@ -139,11 +139,11 @@ Simple tools may not produce cutting edge applications but allow for high produc
 
 Around 1999, Informix licensed the Dynamo Application Server from ATG to offer Informix customers e-commerce solutions. At the time, this application server was quite revolutionary because it allowed to generate dynamic web pages (.jhtml pages) when work on the JSP standard was still ongoing. In addition, .jhtml pages could use reusable custom tags written in Java called droplets. Droplets offered advanced functionality that is still not available in J2EE custom tags today, and did so at least two years before Sun introduced support for custom tags in J2EE 1.3.
 
-### Lessons learned from the use of ATG droplets
+### Lessons learned from using ATG droplets
 There are big benefits to be obtained from standard reusable web components. Development can be clearly divided between UX developers who focus on the presentation and back-end developers who deliver the reusable components.
 
 ### What happened to .jhtml pages and droplets
-Eventually ATG discovered that they had lost the application server battle and that they couldn't compete with BEA's WebLogic or IBM's WebSphere application servers. They migrated their e-commerce and personalization platform to J2EE (by using custom tags) and were acquired by Oracle in 2011.
+Eventually ATG discovered that they had lost the application server battle and that they couldn't compete with BEA's WebLogic or IBM's WebSphere application servers. They migrated their e-commerce and personalization platform to J2EE (by using custom tags, although the droplet name remains) and were acquired by Oracle in 2011.
 
 # Using project Storm to migrate legacy Informix Web Datable and i.Sell web apps to J2EE
 
