@@ -221,7 +221,7 @@ Also add the following lines to register the FileUploadFilter that will handle f
    <filter-class>com.ibm.instantportal.tags.general.utilities.filter.FileUploadFilter</filter-class>
    <init-param>
       <param-name>tempDirectory</param-name>
-      <param-value>C:\IBM\ws\workspace3\InstantPortalWeb\WebContent\temp\</param-value>
+      <param-value>C:\storm\temp\</param-value>
    </init-param>
 </filter>
 <filter-mapping>
@@ -229,6 +229,11 @@ Also add the following lines to register the FileUploadFilter that will handle f
    <url-pattern>/*</url-pattern>
 </filter-mapping>
 ```
+Please feel free to change the path of the directory where the uploaded files will be stored temporarily. Just make sure that it is a location your web application can read from.
+
+The file taglib.tld contains the definition of each one of the standard project storm tags and must be placed in the WEB-INF directory of your java web app on your application server (I usually work with WebSphere Liberty Profile).
+
+** Start developing **
 
 This is all the code that you need to add at the beginning of your JSP page in order to use the project storm tags:
 
@@ -239,8 +244,6 @@ This is all the code that you need to add at the beginning of your JSP page in o
 ```
 
 In general it is recommended that you use two separate taglibs. The first one is project storm's (that is why its prefix is "st"). The second one will contain the tags you create by subclassing either the StormSuccessTag or StormLoopTag classes. Advanced users may also want to subclass StormTag, although this shouldn't be necessary in most cases. More on this later.
-
-The file taglib.tld contains the definition of each one of the standard project storm tags and must be paced in the WEB-INF directory of your java web app on your application server (I usually work with WebSphere Liberty Profile).
 
 ## JSP pages should contain as little Java code as possible to improve readability
 UX developers should be able to build their web pages armed only with a good knowledge of HTML, CSS and JavaScript. By providing them with custom tags that are very similar to standard HTML, they do not need to learn any Java.
