@@ -35,7 +35,9 @@ The main advantage of the web datable was that it made it very easy to develop d
    <title>Simple SQL query Demo</title>`
 </head>`
 <body>`
-   <?MISQL SQL="select first_name, last_name, title from staff;"><b>$1 $2</b>, $3<br><?/MISQL>
+   <?MISQL SQL="select first_name, last_name, title from staff;">
+      <b>$1 $2</b>, $3<br>
+   <?/MISQL>
 </body>
 </html>
 ```
