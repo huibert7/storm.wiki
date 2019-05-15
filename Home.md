@@ -2,17 +2,19 @@
 
 I started working on project Storm in 2001. IBM had just acquired Informix Software and we needed a solution to migrate existing Informix Web Datablade customers to J2EE (preferably to IBM WebSphere).
 
+Project Storm is an opinionated framework that clearly defines how components should be developed, used and documented, which simplifies adoption and increases productivity.
+
 This document is divided into three different sections:
 
 * Origins of Project Storm
 * Using project Storm to migrate legacy Informix Web Datable and i.Sell web apps to J2EE
-* Using project Storm to build modern J2EE web applications
+* Using project Storm to quickly build J2EE web applications
 
 Most developers will probably want to jump directly to the last section
 
 # Origins of Project Storm
 
-Project Storm was developed after IBM acquired the database assets of Informix Software as a tool to help customers migrate their applications built with proprietary technologies to standard J2EE application servers such as IBM's WebSphere.
+Project Storm was developed after IBM acquired the database assets of Informix Software as a tool to help customers migrate their applications built with proprietary technologies to standard J2EE application servers such as IBM's WebSphere. In that process I developed a framework that enabled programmers with little or no J2EE experience to develop complex J2EE web applications.
 
 ## About the Informix Web Datablade
 Illustra was a commercialized version of the Postgres object-relational database management system (DBMS) sold by Illustra Information Technologies, a company formed by Michael Stonebraker and Gary Morgenthaler. The technology's extensibility model centered on DataBlade modules that defined types and associated index methods, operators, and functions for purposes and data domains that included Web publishing, search and manipulation of text, and management of geospatial information. The company was sold to Informix in 1997. The technology was folded into the Informix 7 OnLine product line, leading eventually to the creation of the unified Informix Universal Server (IDS 9.2) product line. The entire Informix product line was sold to IBM in 2001.
@@ -53,6 +55,8 @@ This simple example produces the following HTML page:
 </body>
 </html>
 ```
+
+The code is quite straightforward. The MISQL tag iterates over the result set, producing a line of HTML code for each row retrieved from the database. This is great for beginners who do not have to learn about more complex topics like jndi or connection pools. Anyone with basic SQL knowledge could start writing database backed applications in minutes.
 
 ### Using variables in web pages
 You could create user-defined variables and assign default values to them by setting them using the NAME attribute of the MIVAR tag within an AppPage. The MIVAR tag was also used to display the value of a variable.
