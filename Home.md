@@ -89,7 +89,8 @@ This simple page would be translated by the Web Datablade to:
 The nice thing about the Web datable is that it would automatically parse the header and create variables for all GET and POST parameters, including multipart/form-data used to handle file uploads. Uploaded files would be stored in a temp directory and erased automatically after the page was executed. In this case, the variable would contain the path to the uploaded file. This allowed files to be easily upload to the database in smart blob fields.
 
 **Example (Uploading a file to a blob)**
-```<html>
+```
+<html>
 <head>
    <title>Simple Upload Demo (Page 1)</title>
 </head>
@@ -105,7 +106,8 @@ The nice thing about the Web datable is that it would automatically parse the he
 
 The second page uploads the file to the database.
 
-```<html>
+```
+<html>
 <head>
    <title>Simple Upload Demo (Page 2)</title>
 </head>
@@ -117,7 +119,8 @@ The second page uploads the file to the database.
 
 Like any web development tool, the Informix Web Datablade made it easy to generate conditional web blocks, based on an expression value. For example, the following HTML block would be generated if the $computer variable was defined:
 
-```<?MIBLOCK COND="$(XST,$computer)">
+```
+<?MIBLOCK COND="$(XST,$computer)">
       <?MIVAR>My first computer was an: $computer<?/MIVAR>
    <?/MIBLOCK>
 ```
