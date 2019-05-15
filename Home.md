@@ -169,10 +169,16 @@ The following code snippet (extracted from the Oracle ATG documentation site) sh
   </td>
 </tr>
 ```
+It has been argued that this kind of programming forces UX developers to learn a new language since this is no longer standard HTML. That is true, but the fact is that, as long as all tags are properly documented, this "new" language is extremely easy to learn and I have seen no adoption problems at all. On the contrary, UX developers understand the idea very quickly and start creating new pages using droplets in a snap.
 
 ### Lessons learned from using ATG droplets
-There are big benefits to be obtained from standard reusable web components. Development can be clearly divided between UX developers who focus on the presentation and back-end developers who deliver the reusable components.
+There are big benefits to be obtained from standard reusable web components. For example, development can be clearly divided between UX developers who focus on the presentation and back-end developers who deliver the reusable components. From a code quality point of view, custom tags can be easily unit-tested and code reuse improves robustness.
 
-# Using project Storm to migrate legacy Informix Web Datable and i.Sell web apps to J2EE
+# Using project Storm to migrate legacy Informix Web Datable and i.Sell (or ATG) web apps to J2EE
 
-Between 1997 and 2001 my team and I developed a large number of applications for our customers, including Instant Intranet (a web based CMS) and including and Instant Portal (a collection of reusable components for enterprise use such as online surveys, reporting tool, etc.). After IBM purchased Informix, ATG became a competitor and the future of the Web Datablade became unclear, which made me think about possible options to migrate the applications we had created to J2EE.
+Between 1997 and 2001 my team and I developed a large number of applications for our customers, including Instant Intranet (a web based CMS) and Instant Portal (a collection of reusable components for enterprise use such as online surveys, reporting tool, etc.). After IBM purchased Informix, ATG became a competitor and the future of the Web Datablade became unclear, which made me think about possible options to migrate the applications we had created to J2EE. That is why we started to work on the Project Storm.
+
+At the time I had already decided that encapsulating SQL queries in custom tags was the way to go. JSP pages should not include any SQL queries. JSP tags should return standardized business objects as POJOs (Plain Old Java Beans). That means that (when possible) when a tag either receives or returns a business object such as Customer, Account or Product, it needs to have a clearly defined structure. Therefore, a developer using the FindCustomer, UpdateCustomer or InsertCustomer know exactly what parameter type needs to be supplied. It will always be a Customer java bean.
+
+# Using project Storm to quickly build J2EE web applications
+
