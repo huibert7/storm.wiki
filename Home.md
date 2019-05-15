@@ -178,7 +178,12 @@ There are big benefits to be obtained from standard reusable web components. For
 
 Between 1997 and 2001 my team and I developed a large number of applications for our customers, including Instant Intranet (a web based CMS) and Instant Portal (a collection of reusable components for enterprise use such as online surveys, reporting tool, etc.). After IBM purchased Informix, ATG became a competitor and the future of the Web Datablade became unclear, which made me think about possible options to migrate the applications we had created to J2EE. That is why we started to work on the Project Storm.
 
-At the time I had already decided that encapsulating SQL queries in custom tags was the way to go. JSP pages should not include any SQL queries. JSP tags should return standardized business objects as POJOs (Plain Old Java Beans). That means that (when possible) when a tag either receives or returns a business object such as Customer, Account or Product, it needs to have a clearly defined structure. Therefore, a developer using the FindCustomer, UpdateCustomer or InsertCustomer know exactly what parameter type needs to be supplied. It will always be a Customer java bean.
+At the time I had already decided that encapsulating SQL queries in custom tags was the way to go. JSP pages should definitively never include any SQL queries. Therefore, Project Storm had to provide the following functionality in order to help migrate legacy Web Datablade and ATG web apps:
+
+* General tags that mimic the functionality provided by standard Informix and ATG tags
+* Automatically handle incoming uploaded files
+* A framework that allows Java developers to easily create new custom tags that can be easily documented and used
 
 # Using project Storm to quickly build J2EE web applications
 
+JSP tags should return standardized business objects as POJOs (Plain Old Java Beans). That means that (when possible) when a tag either receives or returns a business object such as Customer, Account or Product, it needs to have a clearly defined structure. Therefore, a developer using the FindCustomer, UpdateCustomer or InsertCustomer know exactly what parameter type needs to be supplied. It will always be a Customer java bean.
