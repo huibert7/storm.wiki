@@ -283,3 +283,24 @@ The <st:Evaluate> tag evaluates expressions using RPN (Reverse Polish Notation) 
 ```
 In this example, the expression compares 9 with param:Template (a parameter received
 by the JSP page) using a less than operator, <. If 9 is less than param:Template, that is the comparison yields a true value, the result will be 1, otherwise 0. The format parameter determines a special output for the result, where the number sign (#) specifies a single digit. All the typical operators are available, such as: + - * / < > <= >= !=.
+
+## For
+<st:For> is a tag used to create cycles, with a similar syntax to Java's for statement. For example:
+
+```
+<st:For indexAttribute=”index” initialValue=”0” finalValue=”<%=(new
+Integer((new Integer(request.getParameter(\”num_options\”))).
+intValue()-1)).toString()%>” step=”1”>
+  <st:Loop name=”index” type=”java.lang.Integer”>
+     <textarea name=”option<%=index%>” cols=”20” rows=”2”>
+     Option <%=index%>
+     </textarea>
+   </st:Loop>
+</st:For>
+```
+In this example the for loop will iterate from the initialValue to the finalValue. the value of the index variable is increased or decreased depending on the step parameter. The step parameter specifies how to change the index value after each iteration. In this example, if the parameter num_options takes the value 3, the output for this example is:
+```
+<textarea name=”option0” cols=”20” rows=”2”>Option 0</textarea>
+<textarea name=”option1” cols=”20” rows=”2”>Option 1</textarea>
+<textarea name=”option2” cols=”20” rows=”2”>Option 2</textarea>
+```
