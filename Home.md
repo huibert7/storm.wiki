@@ -399,3 +399,10 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
         <td colspan="2"><n/a/td>
      </tr>
    </table>
+
+| IsDefined  |
+|------------|:--------:|:------:|:-----:|:----------:|
+| Parameters | Required |  Type  | Range | Expression |
+| paramName  |     *    | String |       |     yes    |
+| Inner tags | Required |  Name  |  Type |            |
+| Case       |          |   n/a  |  n/a  |            |
