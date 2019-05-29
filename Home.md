@@ -381,7 +381,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
      </tr>
      <tr>
         <td>paramName</td>
-        <td>*</td>
+        <td style="text-align:center;">*</td>
         <td>String</td>
         <td></td>
         <td>yes</td>
