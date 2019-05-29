@@ -320,6 +320,59 @@ decimalsSeparator="." thousandsSeparator=",">
 ```
 In this example, the price will be displayed with two decimal places, using a dot as the separator. When the thousandsSeparator parameter is present, the number will be formatted using a comma for every three decimal positions.
 
+<table>
+   <tr>
+      <td colspan="2"><b>IsNull</b></td>
+   </tr>
+   <tr>
+      <td><b>Parameters</b></td>
+      <th>Required</th>
+      <th>Type</th>
+      <th>Range</th>
+      <th>Expression</th>
+   </tr>
+   <tr>
+      <td>number</td>
+      <th>*</th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td>decimals</td>
+      <th>*</th>
+      <th><samp>Integer</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td>decimalsSeparator</td>
+      <th></th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td>thousandsSeparator</td>
+      <th></th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td><b>Inner tags</b</td>
+      <th>Required</th>
+      <th>Name</th>
+      <th colspan="2">Type</th>
+   </tr>
+   <tr>
+      <td>Success</td>
+      <td></td>
+      <th><samp>result</samp></th>
+      <th colspan="2"><samp>java.lang.String</samp></th>
+   </tr>
+</table>
+
 ## IsDefined and IsNull
 The Storm project provides two custom tags to deal with parameter values before using them.
 <st:IsDefined> returns true when the parameter specified in paramName exists. A parameter exists when it has been defined previously in the application. If the parameter is unknown,
