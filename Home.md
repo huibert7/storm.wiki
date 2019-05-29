@@ -468,13 +468,13 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
    <tr>
       <td>Default</td>
       <td></td>
-      <th><h6>n/a</th>
-      <th colspan="2"><h5>n/a</h5></th>
+      <th><code>n/a</code></th>
+      <th colspan="2"><code>n/a</code></th>
    </tr>
    <tr>
       <td>Error</td>
       <td></td>
-      <th><small>n/a</small></th>
-      <th colspan="2"><small>n/a</small></th>
+      <th><code>n/a</code></th>
+      <th colspan="2"><code>n/a</code></th>
    </tr>
 </table>
