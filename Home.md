@@ -306,7 +306,8 @@ In this example the for loop will iterate from the initialValue to the finalValu
 ```
 
 ## FormatNumber
-The <st:FormatNumber> tag is used to give a special format to numbers. Example:
+The <st:FormatNumber> tag is used to give a special format to numbers.
+**Example**
 ```
 <st:FormatNumber number=”<%=(new Double(DSCResult.
 getProduct().getDiscountedPrice())).toString()%>” decimals=”2”
@@ -323,7 +324,7 @@ The Storm project provides two custom tags to deal with parameter values before 
 <st:IsDefined> returns true when the parameter specified in paramName exists. A parameter exists when it has been defined previously in the application. If the parameter is unknown,
 the tag returns false. This tag is very useful to avoid using a parameter that doesn't exist yet.
 
-Example:
+**Example**
 ```
 <st:IsDefined paramName=”Action”>
    <st:Case value=”true”>
@@ -335,9 +336,7 @@ Example:
    </st:Case>
 </st:IsDefined>
 ```
-
-<st:IsNull> returns true when the parameter specified through the value argument is null. This tag avoids NullPointerExceptions from being thrown when a parameter contains the value null.
-
+<st:IsNull> returns true when the parameter specified through the value argument is null. This tag allows developers to avoid NullPointerExceptions from being thrown when a parameter contains the value null.
 ```
 <st:IsNull value=”<%=request.getParameter(\”Filename\”)%>”>
   <st:Case value=”false”>
