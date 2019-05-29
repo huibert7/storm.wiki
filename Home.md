@@ -386,7 +386,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
       <th style="text-align: center"></b>*</th>
       <td><center>String</center></td>
       <td></td>
-      <td><center>yes</center></td>
+      <th></b>yes</th>
    </tr>
    <tr>
       <td><b>Inner tags</b</td>
