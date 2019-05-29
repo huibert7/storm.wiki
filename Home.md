@@ -394,6 +394,12 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
       <th>Name</th>
       <th colspan="2">Type</th>
    </tr>
+   <tr>
+      <td>Case</td>
+      <td></td>
+      <td>n/a</td>
+      <td colspan="2">n/a</td>
+   </tr>
 </table>
 
 | Parameters | Required |  Type  | Range | Expression |
