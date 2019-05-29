@@ -347,3 +347,25 @@ the tag returns false. This tag is very useful to avoid using a parameter that d
   </st:Case>
 </st:IsNull>
 ```
+## Switch
+The switch tag provides a useful substitute for switch statements written in Java. The following example illustrates the use of this tag.
+```
+<st:Switch value=”<%=request.getParameter(\”ChartType\”)%>”>
+   <st:Case value=”LineChart”>
+     <option value=”VerticalBarChart”>Vertical Bars
+     <option value=”HorizontalBarChart”>Horizontal Bars
+     <option value=”LineChart” selected>Lines
+   </st:Case>
+   <st:Case value=”HorizontalBarChart”>
+     <option value=”VerticalBarChart”>Vertical Bars
+     <option value=”HorizontalBarChart” selected>Horizontal Bars
+     <option value=”LineChart”>Lines
+   </st:Case>
+   <st:Default>
+     <option value=”VerticalBarChart”>Vertical Bars
+     <option value=”HorizontalBarChart”>Horizontal Bars
+     <option value=”LineChart”>Lines
+   </st:Default>
+</st:Switch>
+```
+The <st:Default> tag is optional. When it is used, it should be the last one to be included, after all <st:Case> tags. Its contents will be displayed only when no other case is matched.
