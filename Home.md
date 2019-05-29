@@ -448,10 +448,10 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
    </tr>
    <tr>
       <td>value</td>
-      <th><h6>*</th>
+      <th>*</th>
       <td>String</td>
       <td></td>
-      <th><h6>yes</th>
+      <th><samp>yes</samp></th>
    </tr>
    <tr>
       <td><b>Inner tags</b</td>
