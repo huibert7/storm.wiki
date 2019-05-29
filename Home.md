@@ -361,10 +361,10 @@ the tag returns false. This tag is very useful to avoid using a parameter that d
    </tr>
    <tr>
       <td>paramName</td>
-      <th><h6>*</h6></th>
-      <td>String</td>
+      <th>*</th>
+      <th><samp>String</samp></th>
       <td></td>
-      <th><h6>yes</h6></th>
+      <th><samp>yes</samp></th>
    </tr>
    <tr>
       <td><b>Inner tags</b</td>
@@ -375,8 +375,8 @@ the tag returns false. This tag is very useful to avoid using a parameter that d
    <tr>
       <td>Case</td>
       <td></td>
-      <th><h6>n/a</h6></th>
-      <th colspan="2"><h6>n/a</h6></th>
+      <th><samp>n/a</samp></th>
+      <th colspan="2"><samp>n/a</samp></th>
    </tr>
 </table>
 
@@ -393,10 +393,10 @@ the tag returns false. This tag is very useful to avoid using a parameter that d
    </tr>
    <tr>
       <td>value</td>
-      <th><h6>*</h6></th>
-      <td>String</td>
+      <th>*</th>
+      <th><samp>String</samp></th>
       <td></td>
-      <th><h6>yes</h6></th>
+      <th><samp>yes</samp></th>
    </tr>
    <tr>
       <td><b>Inner tags</b</td>
@@ -449,7 +449,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
    <tr>
       <td>value</td>
       <th>*</th>
-      <td>String</td>
+      <th><samp>String</samp></th>
       <td></td>
       <th><samp>yes</samp></th>
    </tr>
