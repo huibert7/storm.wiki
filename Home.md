@@ -375,7 +375,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
       <td colspan="2"><b>IsDefined</b></td>
    </tr>
    <tr>
-      <th>Parameters</th>
+      <td><b>Parameters</b></td>
       <th>Required</th>
       <th>Type</th>
       <th>Range</th>
@@ -389,7 +389,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
       <td><center>yes</center></td>
    </tr>
    <tr>
-      <th>Inner tags</th>
+      <td><b>Inner tags</b</td>
       <th>Required</th>
       <th>Name</th>
       <th colspan="2">Type</th>
