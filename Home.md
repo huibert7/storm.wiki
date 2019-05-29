@@ -317,3 +317,31 @@ decimalsSeparator="." thousandsSeparator=",">
 </st:FormatNumber>
 ```
 In this example, the price will be displayed with two decimal places, using a dot as the separator. When the thousandsSeparator parameter is present, the number will be formatted using a comma for every three decimal positions.
+
+## IsDefined and IsNull
+The Storm project provides two custom tags to deal with parameter values before using them.
+<st:IsDefined> returns true when the parameter specified in paramName exists. A parameter exists when it has been defined previously in the application. If the parameter is unknown,
+the tag returns false. This tag is very useful to avoid using a parameter that doesn't exist yet.
+
+Example:
+```
+<st:IsDefined paramName=”Action”>
+   <st:Case value=”true”>
+     <st:Switch value=”<%=request.getParameter(\”Action\”)%>”>
+        <st:Case value=”Approve”>
+           <!-- Do something -->
+        </st:Case>
+     </st:Switch>
+   </st:Case>
+</st:IsDefined>
+```
+
+<st:IsNull> returns true when the parameter specified through the value argument is null. This tag avoids NullPointerExceptions from being thrown when a parameter contains the value null.
+
+```
+<st:IsNull value=”<%=request.getParameter(\”Filename\”)%>”>
+  <st:Case value=”false”>
+     <!-- Do something -->
+  </st:Case>
+</st:IsNull>
+```
