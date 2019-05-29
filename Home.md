@@ -371,7 +371,7 @@ The switch tag provides a useful substitute for switch statements written in Jav
 The <st:Default> tag is optional. When it is used, it should be the last one to be included, after all <st:Case> tags. Its contents will be displayed only when no other case is matched.
 
    <table border="0">
-     <tr><td colspan="2" style="background-color:red">IsDefined</td><td colspan="3"</td></tr>
+     <tr><td colspan="2">IsDefined</td></tr>
      <tr>
         <td>Parameters</td>
         <td>Required</td>
