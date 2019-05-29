@@ -1,10 +1,3 @@
-<style>
-td {
-   background-color: #8842d5;
-   color: white;
-}
-</style>
-
 # Welcome to project Storm
 
 I started working on project Storm in 2001. IBM had just acquired Informix Software and we needed a solution to migrate existing Informix Web Datablade customers to J2EE (preferably to IBM WebSphere).
@@ -379,7 +372,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
 
 <dl>
    <table border="0">
-     <tr><td colspan="2" style="background-color: #8842d5;">IsDefined</td><td colspan="3"</td></tr>
+     <tr><td colspan="2" bgcolor="#8842d5">IsDefined</td><td colspan="3"</td></tr>
      <tr>
         <td>Parameters</td>
         <td>Required</td>
