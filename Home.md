@@ -305,6 +305,59 @@ In this example the for loop will iterate from the initialValue to the finalValu
 <textarea name=”option2” cols=”20” rows=”2”>Option 2</textarea>
 ```
 
+<table>
+   <tr>
+      <td colspan="2"><b>For</b></td>
+   </tr>
+   <tr>
+      <td><b>Parameters</b></td>
+      <th>Required</th>
+      <th>Type</th>
+      <th>Range</th>
+      <th>Expression</th>
+   </tr>
+   <tr>
+      <td>indexAttribute</td>
+      <th>*</th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td>initialValue</td>
+      <th>*</th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td>finalValue</td>
+      <th></th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td>step</td>
+      <th></th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td><b>Inner tags</b</td>
+      <th>Required</th>
+      <th>Name</th>
+      <th colspan="2">Type</th>
+   </tr>
+   <tr>
+      <td>Loop</td>
+      <td></td>
+      <th><samp><i>indexAttribute</i></samp></th>
+      <th colspan="2"><samp>java.lang.Integer</samp></th>
+   </tr>
+</table>
+
 ## FormatNumber
 The <st:FormatNumber> tag is used to give a special format to numbers.
 
