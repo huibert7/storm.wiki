@@ -407,8 +407,8 @@ the tag returns false. This tag is very useful to avoid using a parameter that d
    <tr>
       <td>Case</td>
       <td></td>
-      <th><h6>n/a</h6></th>
-      <th colspan="2"><h6>n/a</h6></th>
+      <th><samp>n/a</samp></th>
+      <th colspan="2"><samp>n/a</samp></th>
    </tr>
 </table>
 
