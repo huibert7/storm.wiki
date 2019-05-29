@@ -347,28 +347,6 @@ the tag returns false. This tag is very useful to avoid using a parameter that d
   </st:Case>
 </st:IsNull>
 ```
-## Switch
-The switch tag provides a useful substitute for switch statements written in Java. The following example illustrates the use of this tag.
-```
-<st:Switch value=”<%=request.getParameter(\”ChartType\”)%>”>
-   <st:Case value=”LineChart”>
-     <option value=”VerticalBarChart”>Vertical Bars
-     <option value=”HorizontalBarChart”>Horizontal Bars
-     <option value=”LineChart” selected>Lines
-   </st:Case>
-   <st:Case value=”HorizontalBarChart”>
-     <option value=”VerticalBarChart”>Vertical Bars
-     <option value=”HorizontalBarChart” selected>Horizontal Bars
-     <option value=”LineChart”>Lines
-   </st:Case>
-   <st:Default>
-     <option value=”VerticalBarChart”>Vertical Bars
-     <option value=”HorizontalBarChart”>Horizontal Bars
-     <option value=”LineChart”>Lines
-   </st:Default>
-</st:Switch>
-```
-The <st:Default> tag is optional. When it is used, it should be the last one to be included, after all <st:Case> tags. Its contents will be displayed only when no other case is matched.
 
 <table>
    <tr>
@@ -401,3 +379,58 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
       <th colspan="2"><h6>n/a</h6></th>
    </tr>
 </table>
+
+<table>
+   <tr>
+      <td colspan="2"><b>IsNull</b></td>
+   </tr>
+   <tr>
+      <td><b>Parameters</b></td>
+      <th>Required</th>
+      <th>Type</th>
+      <th>Range</th>
+      <th>Expression</th>
+   </tr>
+   <tr>
+      <td>value</td>
+      <th><h6>*</h6></th>
+      <td>String</td>
+      <td></td>
+      <th><h6>yes</h6></th>
+   </tr>
+   <tr>
+      <td><b>Inner tags</b</td>
+      <th>Required</th>
+      <th>Name</th>
+      <th colspan="2">Type</th>
+   </tr>
+   <tr>
+      <td>Case</td>
+      <td></td>
+      <th><h6>n/a</h6></th>
+      <th colspan="2"><h6>n/a</h6></th>
+   </tr>
+</table>
+
+## Switch
+The switch tag provides a useful substitute for switch statements written in Java. The following example illustrates the use of this tag.
+```
+<st:Switch value=”<%=request.getParameter(\”ChartType\”)%>”>
+   <st:Case value=”LineChart”>
+     <option value=”VerticalBarChart”>Vertical Bars
+     <option value=”HorizontalBarChart”>Horizontal Bars
+     <option value=”LineChart” selected>Lines
+   </st:Case>
+   <st:Case value=”HorizontalBarChart”>
+     <option value=”VerticalBarChart”>Vertical Bars
+     <option value=”HorizontalBarChart” selected>Horizontal Bars
+     <option value=”LineChart”>Lines
+   </st:Case>
+   <st:Default>
+     <option value=”VerticalBarChart”>Vertical Bars
+     <option value=”HorizontalBarChart”>Horizontal Bars
+     <option value=”LineChart”>Lines
+   </st:Default>
+</st:Switch>
+```
+The <st:Default> tag is optional. When it is used, it should be the last one to be included, after all <st:Case> tags. Its contents will be displayed only when no other case is matched.
