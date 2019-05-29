@@ -386,7 +386,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
       <th><h6>*</h6></th>
       <td>String</td>
       <td></td>
-      <th><span>yes</span></th>
+      <th><h6>yes</h6></th>
    </tr>
    <tr>
       <td><b>Inner tags</b</td>
