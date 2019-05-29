@@ -304,3 +304,16 @@ In this example the for loop will iterate from the initialValue to the finalValu
 <textarea name=”option1” cols=”20” rows=”2”>Option 1</textarea>
 <textarea name=”option2” cols=”20” rows=”2”>Option 2</textarea>
 ```
+
+## FormatNumber
+The <st:FormatNumber> tag is used to give a special format to numbers. Example:
+```
+<st:FormatNumber number=”<%=(new Double(DSCResult.
+getProduct().getDiscountedPrice())).toString()%>” decimals=”2”
+decimalsSeparator="." thousandsSeparator=",">
+   <st:Success name=”formattedNumber” type=”java.lang.String”>
+     <td><font size=”-1”><%=formattedNumber%></td>
+   </st:Success>
+</st:FormatNumber>
+```
+In this example, the price will be displayed with two decimal places, using a dot as the separator. When the thousandsSeparator parameter is present, the number will be formatted using a comma for every three decimal positions.
