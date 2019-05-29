@@ -274,12 +274,12 @@ Project Storm provides the following custom tags which are useful for flow contr
 ## Evaluate
 The <st:Evaluate> tag evaluates expressions using RPN (Reverse Polish Notation) also known as postfix notation. This notation allows mathematical expressions to be specified without parentheses by placing the operators after the operands. The result of the evaluation is stored in a variable called result. The following example illustrates the use of this tag:
 
-´´´
-<ip:Evaluate formula=”9 param:Template <” format=”#”>
-   <ip:Success name=”dummy” type=”java.lang.String”>
+```
+<st:Evaluate formula=”9 param:Template <” format=”#”>
+   <st:Success name=”dummy” type=”java.lang.String”>
      Result: <%=result%>
-   </ip:Success>
-</ip:Evaluate>
-´´´
+   </st:Success>
+</st:Evaluate>
+```
 In this example, the expression compares 9 with param:Template (a parameter received
 by the JSP page) using a less than operator, <. If 9 is less than param:Template, that is the comparison yields a true value, the result will be 1, otherwise 0. The format parameter determines a special output for the result, where the number sign (#) specifies a single digit. All the typical operators are available, such as: + - * / < > <= >= !=.
