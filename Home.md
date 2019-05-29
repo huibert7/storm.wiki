@@ -338,9 +338,9 @@ the tag returns false. This tag is very useful to avoid using a parameter that d
 </st:IsDefined>
 ```
 <st:IsNull> returns true when the parameter specified through the value argument is null. This tag allows developers to avoid NullPointerExceptions from being thrown when a parameter contains the value null.
-```
 
 **Example**
+```
 <st:IsNull value=”<%=request.getParameter(\”Filename\”)%>”>
   <st:Case value=”false”>
      <!-- Do something -->
