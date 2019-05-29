@@ -307,6 +307,7 @@ In this example the for loop will iterate from the initialValue to the finalValu
 
 ## FormatNumber
 The <st:FormatNumber> tag is used to give a special format to numbers.
+
 **Example**
 ```
 <st:FormatNumber number=”<%=(new Double(DSCResult.
@@ -338,6 +339,8 @@ the tag returns false. This tag is very useful to avoid using a parameter that d
 ```
 <st:IsNull> returns true when the parameter specified through the value argument is null. This tag allows developers to avoid NullPointerExceptions from being thrown when a parameter contains the value null.
 ```
+
+**Example**
 <st:IsNull value=”<%=request.getParameter(\”Filename\”)%>”>
   <st:Case value=”false”>
      <!-- Do something -->
