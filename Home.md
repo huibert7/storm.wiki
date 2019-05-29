@@ -469,7 +469,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
       <td>Default</td>
       <td></td>
       <th><h6>n/a</th>
-      <th colspan="2"><h6>n/a</th>
+      <th colspan="2"><h5>n/a</h5></th>
    </tr>
    <tr>
       <td>Error</td>
