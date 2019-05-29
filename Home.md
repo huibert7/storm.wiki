@@ -462,19 +462,19 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
    <tr>
       <td>Case</td>
       <td></td>
-      <th><h6>n/a</th>
-      <th colspan="2"><h6>n/a</th>
+      <th><samp>n/a</samp></th>
+      <th colspan="2"><samp>n/a</samp></th>
    </tr>
    <tr>
       <td>Default</td>
       <td></td>
-      <th><code>n/a</code></th>
-      <th colspan="2"><code>n/a</code></th>
+      <th><samp>n/a</samp></th>
+      <th colspan="2"><samp>n/a</samp></th>
    </tr>
    <tr>
       <td>Error</td>
       <td></td>
-      <th><code>n/a</code></th>
-      <th colspan="2"><code>n/a</code></th>
+      <th><samp>n/a</samp></th>
+      <th colspan="2"><samp>n/a</samp></th>
    </tr>
 </table>
