@@ -1,3 +1,10 @@
+<style>
+td {
+   background-color: #8842d5;
+   color: white;
+}
+</style>
+
 # Welcome to project Storm
 
 I started working on project Storm in 2001. IBM had just acquired Informix Software and we needed a solution to migrate existing Informix Web Datablade customers to J2EE (preferably to IBM WebSphere).
@@ -371,7 +378,7 @@ The switch tag provides a useful substitute for switch statements written in Jav
 The <st:Default> tag is optional. When it is used, it should be the last one to be included, after all <st:Case> tags. Its contents will be displayed only when no other case is matched.
 
 <dl>
-   <table>
+   <table border="0">
      <tr><td colspan="2">IsDefined</td><td colspan="3"</td></tr>
      <tr>
         <td>Parameters</td>
