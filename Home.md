@@ -260,6 +260,7 @@ In general it is recommended that you use two separate taglibs. The first one is
 JSP tags should return standardized business objects as POJOs (Plain Old Java Beans). That means that (when possible) when a tag either receives or returns a business object such as Customer, Account or Product, it needs to have a clearly defined structure. Therefore, a developer using the FindCustomer, UpdateCustomer or InsertCustomer know exactly what parameter type needs to be supplied. It will always be a Customer java bean.
 
 ## Documentation should be easy to write and easy to consume
+Most developers hate coding standards unless they get to chose them. That said, it is hard to argue that coding standards do no help improve code readability and code overall code quality. Project Storm also tries to make new developers more productive, quicker by providing a simple way to document the reusable code (in this case, the custom tags). By ensuring that all custom tags behave in a similar way and use a common set of inner tags, learning to use new tags is extremely easy. In most cases, new front-end developers will feel comfortable using existing Project Storm's custom tags in a matter of hours. Back-end developers can start producing new custom tags in a day.
 
 # Project Storm custom tags
 Project Storm provides the following custom tags which are useful for flow control operations, formatting, and to determine the value of parameters.
