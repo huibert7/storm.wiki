@@ -322,7 +322,7 @@ In this example, the price will be displayed with two decimal places, using a do
 
 <table>
    <tr>
-      <td colspan="2"><b>IsNull</b></td>
+      <td colspan="2"><b>FormatNumber</b></td>
    </tr>
    <tr>
       <td><b>Parameters</b></td>
