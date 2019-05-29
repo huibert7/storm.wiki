@@ -397,7 +397,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
    <tr>
       <td>Case</td>
       <td></td>
-      <tr><h6>n/a</h6></tr>
-      <tr colspan="2"><h6>n/a</h6></tr>
+      <th><h6>n/a</h6></th>
+      <th colspan="2"><h6>n/a</h6></th>
    </tr>
 </table>
