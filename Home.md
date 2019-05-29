@@ -260,3 +260,26 @@ In general it is recommended that you use two separate taglibs. The first one is
 JSP tags should return standardized business objects as POJOs (Plain Old Java Beans). That means that (when possible) when a tag either receives or returns a business object such as Customer, Account or Product, it needs to have a clearly defined structure. Therefore, a developer using the FindCustomer, UpdateCustomer or InsertCustomer know exactly what parameter type needs to be supplied. It will always be a Customer java bean.
 
 ## Documentation should be easy to write and easy to consume
+
+# Project Storm custom tags
+Project Storm provides the following custom tags which are useful for flow control operations, formatting, and to determine the value of parameters.
+
+* Evaluate
+* For
+* FormatNumber
+* IsDefined
+* IsNull
+* Switch
+
+## Evaluate
+The <st:Evaluate> tag evaluates expressions using RPN (Reverse Polish Notation) also known as postfix notation. This notation allows mathematical expressions to be specified without parentheses by placing the operators after the operands. The result of the evaluation is stored in a variable called result. The following example illustrates the use of this tag:
+
+´´´
+<ip:Evaluate formula=”9 param:Template <” format=”#”>
+   <ip:Success name=”dummy” type=”java.lang.String”>
+     Result: <%=result%>
+   </ip:Success>
+</ip:Evaluate>
+´´´
+In this example, the expression compares 9 with param:Template (a parameter received
+by the JSP page) using a less than operator, <. If 9 is less than param:Template, that is the comparison yields a true value, the result will be 1, otherwise 0. The format parameter determines a special output for the result, where the number sign (#) specifies a single digit. All the typical operators are available, such as: + - * / < > <= >= !=.
