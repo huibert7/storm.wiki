@@ -437,7 +437,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
 
 <table>
    <tr>
-      <td colspan="2"><b>IsDefined</b></td>
+      <td colspan="2"><b>Switch</b></td>
    </tr>
    <tr>
       <td><b>Parameters</b></td>
@@ -463,18 +463,18 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
       <td>Case</td>
       <td></td>
       <th><h6>n/a</h6></th>
-      <th colspan="2"><h6>n/a</h6></th>
+      <th colspan="2"><h6>n/a</th>
    </tr>
    <tr>
       <td>Default</td>
       <td></td>
       <th><h6>n/a</h6></th>
-      <th colspan="2"><h6>n/a</h6></th>
+      <th colspan="2"><h6>n/a</th>
    </tr>
    <tr>
       <td>Error</td>
       <td></td>
       <th><h6>n/a</h6></th>
-      <th colspan="2"><h6>n/a</h6></th>
+      <th colspan="2"><h6>n/a</th>
    </tr>
 </table>
