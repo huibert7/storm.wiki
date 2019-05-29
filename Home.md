@@ -284,6 +284,45 @@ The <st:Evaluate> tag evaluates expressions using RPN (Reverse Polish Notation) 
 In this example, the expression compares 9 with param:Template (a parameter received
 by the JSP page) using a less than operator, <. If 9 is less than param:Template, that is the comparison yields a true value, the result will be 1, otherwise 0. The format parameter determines a special output for the result, where the number sign (#) specifies a single digit. All the typical operators are available, such as: + - * / < > <= >= !=.
 
+<table>
+   <tr>
+      <td colspan="2"><b>Evaluate</b></td>
+   </tr>
+   <tr>
+      <td><b>Parameters</b></td>
+      <th>Required</th>
+      <th>Type</th>
+      <th>Range</th>
+      <th>Expression</th>
+   </tr>
+   <tr>
+      <td>formula</td>
+      <th>*</th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td>format</td>
+      <th></th>
+      <th><samp>String</samp></th>
+      <td></td>
+      <th><samp>yes</samp></th>
+   </tr>
+   <tr>
+      <td><b>Inner tags</b</td>
+      <th>Required</th>
+      <th>Name</th>
+      <th colspan="2">Type</th>
+   </tr>
+   <tr>
+      <td>Success</td>
+      <td></td>
+      <th><samp>result</i></samp></th>
+      <th colspan="2"><samp>java.lang.String</samp></th>
+   </tr>
+</table>
+
 ## For
 <st:For> is a tag used to create cycles, with a similar syntax to Java's for statement. For example:
 
