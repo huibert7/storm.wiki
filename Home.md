@@ -474,7 +474,7 @@ The <st:Default> tag is optional. When it is used, it should be the last one to 
    <tr>
       <td>Error</td>
       <td></td>
-      <th><em>n/a</em></th>
-      <th colspan="2"><cite>n/a</cite></th>
+      <th><small>n/a</small></th>
+      <th colspan="2"><small>n/a</small></th>
    </tr>
 </table>
